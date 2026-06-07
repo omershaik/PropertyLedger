@@ -1,0 +1,25 @@
+// vitest.config.ts
+import { defineConfig } from "file:///tmp/pl-virtual/vitest@2.1.9_@types+node@20.19.39_lightningcss@1.32.0/node_modules/vitest/dist/config.js";
+var vitest_config_default = defineConfig({
+  test: {
+    environment: "node",
+    include: ["src/**/*.test.ts"],
+    coverage: {
+      provider: "v8",
+      reporter: ["text", "html"],
+      include: ["src/**/*.ts"],
+      exclude: ["src/**/*.test.ts", "src/index.ts"],
+      thresholds: {
+        // CLAUDE.md: core domain logic ≥ 90% coverage. ULPIN is core.
+        lines: 90,
+        functions: 90,
+        branches: 85,
+        statements: 90
+      }
+    }
+  }
+});
+export {
+  vitest_config_default as default
+};
+//# sourceMappingURL=data:application/json;base64,ewogICJ2ZXJzaW9uIjogMywKICAic291cmNlcyI6IFsidml0ZXN0LmNvbmZpZy50cyJdLAogICJzb3VyY2VzQ29udGVudCI6IFsiY29uc3QgX192aXRlX2luamVjdGVkX29yaWdpbmFsX2Rpcm5hbWUgPSBcIi9zZXNzaW9ucy9sb3Zpbmcta2Vlbi1ldWxlci9tbnQvUHJvcGVydHlMZWRnZXIvcGFja2FnZXMvdWxwaW5cIjtjb25zdCBfX3ZpdGVfaW5qZWN0ZWRfb3JpZ2luYWxfZmlsZW5hbWUgPSBcIi9zZXNzaW9ucy9sb3Zpbmcta2Vlbi1ldWxlci9tbnQvUHJvcGVydHlMZWRnZXIvcGFja2FnZXMvdWxwaW4vdml0ZXN0LmNvbmZpZy50c1wiO2NvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9pbXBvcnRfbWV0YV91cmwgPSBcImZpbGU6Ly8vc2Vzc2lvbnMvbG92aW5nLWtlZW4tZXVsZXIvbW50L1Byb3BlcnR5TGVkZ2VyL3BhY2thZ2VzL3VscGluL3ZpdGVzdC5jb25maWcudHNcIjtpbXBvcnQgeyBkZWZpbmVDb25maWcgfSBmcm9tIFwidml0ZXN0L2NvbmZpZ1wiO1xuXG4vKipcbiAqIEZpcnN0IFZpdGVzdCBjb25maWcgaW4gdGhlIG1vbm9yZXBvLiBQYXR0ZXJuIGZvciBvdGhlciBwYWNrYWdlczpcbiAqICAgLSBgZW52aXJvbm1lbnQ6IFwibm9kZVwiYCBmb3IgYmFja2VuZCAvIHB1cmUgcGFja2FnZXMuXG4gKiAgIC0gYGVudmlyb25tZW50OiBcImpzZG9tXCJgIG9ubHkgZm9yIGZyb250ZW5kIGNvbXBvbmVudCB0ZXN0cy5cbiAqICAgLSBDby1sb2NhdGUgdGVzdHMgYXMgYGZvby50ZXN0LnRzYCBuZXh0IHRvIGBmb28udHNgLiBJbnRlZ3JhdGlvbiB0ZXN0c1xuICogICAgIGdldCBhbiBgLmludGVncmF0aW9uLnRlc3QudHNgIHN1ZmZpeCBzbyB3ZSBjYW4gc3BsaXQgZmFzdCB2cy4gc2xvdyBydW5zLlxuICovXG5leHBvcnQgZGVmYXVsdCBkZWZpbmVDb25maWcoe1xuICB0ZXN0OiB7XG4gICAgZW52aXJvbm1lbnQ6IFwibm9kZVwiLFxuICAgIGluY2x1ZGU6IFtcInNyYy8qKi8qLnRlc3QudHNcIl0sXG4gICAgY292ZXJhZ2U6IHtcbiAgICAgIHByb3ZpZGVyOiBcInY4XCIsXG4gICAgICByZXBvcnRlcjogW1widGV4dFwiLCBcImh0bWxcIl0sXG4gICAgICBpbmNsdWRlOiBbXCJzcmMvKiovKi50c1wiXSxcbiAgICAgIGV4Y2x1ZGU6IFtcInNyYy8qKi8qLnRlc3QudHNcIiwgXCJzcmMvaW5kZXgudHNcIl0sXG4gICAgICB0aHJlc2hvbGRzOiB7XG4gICAgICAgIC8vIENMQVVERS5tZDogY29yZSBkb21haW4gbG9naWMgXHUyMjY1IDkwJSBjb3ZlcmFnZS4gVUxQSU4gaXMgY29yZS5cbiAgICAgICAgbGluZXM6IDkwLFxuICAgICAgICBmdW5jdGlvbnM6IDkwLFxuICAgICAgICBicmFuY2hlczogODUsXG4gICAgICAgIHN0YXRlbWVudHM6IDkwLFxuICAgICAgfSxcbiAgICB9LFxuICB9LFxufSk7XG4iXSwKICAibWFwcGluZ3MiOiAiO0FBQTZXLFNBQVMsb0JBQW9CO0FBUzFZLElBQU8sd0JBQVEsYUFBYTtBQUFBLEVBQzFCLE1BQU07QUFBQSxJQUNKLGFBQWE7QUFBQSxJQUNiLFNBQVMsQ0FBQyxrQkFBa0I7QUFBQSxJQUM1QixVQUFVO0FBQUEsTUFDUixVQUFVO0FBQUEsTUFDVixVQUFVLENBQUMsUUFBUSxNQUFNO0FBQUEsTUFDekIsU0FBUyxDQUFDLGFBQWE7QUFBQSxNQUN2QixTQUFTLENBQUMsb0JBQW9CLGNBQWM7QUFBQSxNQUM1QyxZQUFZO0FBQUE7QUFBQSxRQUVWLE9BQU87QUFBQSxRQUNQLFdBQVc7QUFBQSxRQUNYLFVBQVU7QUFBQSxRQUNWLFlBQVk7QUFBQSxNQUNkO0FBQUEsSUFDRjtBQUFBLEVBQ0Y7QUFDRixDQUFDOyIsCiAgIm5hbWVzIjogW10KfQo=

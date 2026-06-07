@@ -1,0 +1,40 @@
+{
+  "name": "@propertyledger/core",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Pure domain types and logic for PropertyLedger. No I/O, no frameworks.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./property": "./src/property/index.ts",
+    "./property/types": "./src/property/types.ts",
+    "./property/events": "./src/property/events.ts",
+    "./audit": "./src/audit/index.ts",
+    "./audit/types": "./src/audit/types.ts",
+    "./audit/methodology": "./src/audit/methodology.ts",
+    "./audit/scoring": "./src/audit/scoring.ts",
+    "./audit/check-runner": "./src/audit/check-runner.ts",
+    "./audit/pipeline": "./src/audit/pipeline.ts",
+    "./certificate": "./src/certificate/index.ts",
+    "./certificate/types": "./src/certificate/types.ts",
+    "./certificate/canonical": "./src/certificate/canonical.ts",
+    "./certificate/hashing": "./src/certificate/hashing.ts",
+    "./certificate/signing": "./src/certificate/signing.ts"
+  },
+  "scripts": {
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.7.0",
+    "@noble/hashes": "^1.6.1"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "2.1.9",
+    "vitest": "^2.1.8"
+  }
+}

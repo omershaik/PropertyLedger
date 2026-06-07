@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+/* ──────────────────────────────────────────────────────────────────────────
+   PropertyLedger design tokens.
+
+   Tailwind 4 reads these via the `@theme` directive — every token here is
+   automatically exposed as a Tailwind utility (e.g. `bg-pl-cream`, `text-pl-ink`,
+   `font-display`). We also keep them as raw CSS custom properties so non-Tailwind
+   contexts (Next/font, third-party widgets) can reference them.
+   ────────────────────────────────────────────────────────────────────────── */
+
+@theme {
+  /* Foundational palette — from the brand guidelines. */
+  --color-pl-ink: #0e1a24;
+  --color-pl-ink-soft: #1a2935;
+  --color-pl-cream: #f7f2e7;
+  --color-pl-cream-soft: #fbf8f0;
+  --color-pl-paper: #ffffff;
+
+  /* Trust + authority. */
+  --color-pl-emerald: #1b5e3a;
+  --color-pl-emerald-soft: #2d7a52;
+  --color-pl-emerald-bg: #ecf4ef;
+  --color-pl-gold: #b08d3f;
+  --color-pl-gold-soft: #d4ad5c;
+  --color-pl-gold-bg: #faf3e0;
+
+  /* Semantic. */
+  --color-pl-success: #1b5e3a;
+  --color-pl-warning: #b08d3f;
+  --color-pl-danger: #b33a3a;
+  --color-pl-info: #2c5282;
+
+  /* Text scale. */
+  --color-pl-text: #0e1a24;
+  --color-pl-text-soft: #3a4a58;
+  --color-pl-text-muted: #6b7a87;
+  --color-pl-text-faint: #9aa5b0;
+
+  /* Strokes. */
+  --color-pl-border: #e0d9c8;
+  --color-pl-border-soft: #efe8d6;
+  --color-pl-rule: #d4cdb8;
+
+  /* Type families — bound to Next/font CSS variables in lib/fonts.ts. */
+  --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+/* Base styles. Restraint over ornament. */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background: var(--color-pl-cream);
+  color: var(--color-pl-ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Selection styling — gold-on-ink, not the OS default. */
+::selection {
+  background: var(--color-pl-gold);
+  color: var(--color-pl-paper);
+}

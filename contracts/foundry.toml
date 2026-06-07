@@ -1,0 +1,45 @@
+[profile.default]
+src = "src"
+test = "test"
+script = "script"
+out = "out"
+libs = ["lib"]
+solc = "0.8.24"
+optimizer = true
+optimizer_runs = 200
+# Polygon PoS supports the Paris EVM features. Avoid newer opcodes that some
+# subnets / L2s lag on. Override per-target if needed.
+evm_version = "paris"
+via_ir = false
+verbosity = 2
+ffi = false
+auto_detect_solc = false
+remappings = []
+
+# Force code style consistency at format time.
+[fmt]
+line_length = 120
+tab_width = 4
+bracket_spacing = true
+int_types = "long"
+multiline_func_header = "all"
+quote_style = "double"
+number_underscore = "thousands"
+single_line_statement_blocks = "preserve"
+override_spacing = false
+wrap_comments = true
+
+# Strict gas snapshots (turn on once we have actual tests).
+[fuzz]
+runs = 256
+
+[invariant]
+runs = 64
+depth = 64
+fail_on_revert = false
+
+# Network-specific profiles plug in at deploy time. Empty for the MVP skeleton —
+# we add Polygon mainnet / Amoy and Avalanche subnet RPCs when we wire deploys.
+[rpc_endpoints]
+
+[etherscan]

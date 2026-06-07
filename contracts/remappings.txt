@@ -1,0 +1,6 @@
+# Remappings will land here when we install dependencies via `forge install`.
+# Expected entries (added when corresponding lib is installed):
+#   forge-std/=lib/forge-std/src/
+#   @openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/
+#   @openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/
+#   @tokeny/erc-3643/=lib/erc-3643/contracts/
