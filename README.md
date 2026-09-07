@@ -1,12 +1,11 @@
 <h1 align="center">🏛️ PropertyLedger</h1>
-<p align="center"><b>Trust infrastructure for real estate — "CIBIL for property, but for projects."</b><br>
-<i>Audit a development against a 47-point legal/title checklist, score it 0–1000, and issue a publicly verifiable, tamper-proof certificate.</i></p>
+<p align="center"><b>A transparent legal and title review workflow for property projects.</b><br>
+<i>Model review evidence, calculate an explainable score, preserve human approval, and issue a publicly verifiable certificate.</i></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-MVP-blue">
   <img src="https://img.shields.io/badge/stack-Turborepo%20%C2%B7%20Next.js%20%C2%B7%20Fastify%20%C2%B7%20Drizzle-success">
   <img src="https://img.shields.io/badge/chain-Polygon%20%2B%20Avalanche%20subnet-7B3FE4">
-  <img src="https://img.shields.io/badge/license-Proprietary-lightgrey">
 </p>
 
 ---
@@ -17,16 +16,16 @@ In emerging real-estate markets, buyers and partners can't easily tell a clean p
 
 ## What it does
 
-- Audits a project against a **47-point legal/title checklist**.
-- Produces a **Trust Score (0–1000)** and a public, shareable certificate.
-- **Anchors each certificate on-chain** (Polygon mainnet) so it's tamper-proof; full audit data lives on a permissioned Avalanche subnet, keyed on the property's ULPIN.
-- The product never says "blockchain" to end users — just "tamper-proof," "verifiable," "permanent record."
+- Models a legal and title review framework designed around 47 evidence points.
+- Produces an explainable score and a public, shareable certificate.
+- Preserves human approval and audit events for high risk decisions.
+- Includes prototype contracts for certificate anchoring and verification.
 
-## Why it's interesting (and Dubai-relevant)
+## Product and architecture decisions
 
-The architecture deliberately **abstracts data sources** so the product stays valid both today (fragmented registries, manual/OCR data) and tomorrow, when land records move on-chain. That's the exact direction Dubai is already going — **on-chain title deeds and Dubai Land Department (DLD) open-data verification** — so the same design transplants directly to the UAE market.
+The architecture deliberately abstracts data sources so registry integrations, manual review, and document extraction can share the same domain model. Scoring remains deterministic and explainable. Legal judgment is treated as an approval step, not delegated to an automated score.
 
-> Built by a real-estate operator (co-founder of a development company) using AI coding tools (Claude Code, Cursor, Codex, Gemini) — domain knowledge + AI product building.
+> Shaped by direct real estate operating work at CodeSpellStudio. Mohammed Omer Shaik led the product workflow, domain model, architecture, implementation, and validation using AI assisted development tools.
 
 ## Architecture
 
@@ -67,7 +66,7 @@ pnpm dev | build | typecheck | lint | test | format
 ```
 
 ## Status
-MVP — single-state (Karnataka) scope, with a named pilot development as customer zero.
+MVP. The public repository contains the review workflow, deterministic scoring, API and web layers, tests, audit events, certificate logic, and prototype contracts. The checked in methodology intentionally uses an example-only subset of legal checks. A production catalog requires counsel review and verified registry integrations.
 
-## License
-Currently Proprietary © PropertyLedger Tech Pvt Ltd. *(If you want others to reuse it, switch to MIT — otherwise keep it source-available for portfolio viewing.)*
+## Repository use
+This repository is public for portfolio review. No reuse license is granted.
